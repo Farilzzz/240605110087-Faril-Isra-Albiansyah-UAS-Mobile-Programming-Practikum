@@ -98,3 +98,35 @@ flutter test
 ```
 
 Repository menyediakan pengujian teknis pada folder test. Hasil analisis saat penyiapan repository dilaporkan terpisah; pengujian UI/perangkat Android dilakukan mahasiswa, bukan diklaim dari publikasi repository.
+
+## Riwayat Pengembangan dari UTS ke UAS
+
+Aplikasi GetFitGym pada UAS merupakan pengembangan dari konsep aplikasi gym yang telah dibuat pada UTS Praktikum Mobile Programming.
+
+Pada UTS, aplikasi berfokus pada penyediaan informasi latihan menggunakan ExerciseDB API. Pengguna dapat melihat daftar latihan, mencari gerakan berdasarkan nama atau bagian tubuh, serta membuka detail latihan yang dilengkapi GIF dan instruksi.
+
+Pada UAS, aplikasi dikembangkan dengan cakupan fitur yang lebih luas. Pengguna dapat membuat akun lokal, mengelola profil, menyimpan latihan favorit, menyusun jadwal workout, menerima pengingat, menjalankan sesi latihan, serta mencatat riwayat latihan.
+
+Dalam proses pengembangan UAS, struktur project dan pengorganisasian source code disusun kembali untuk mendukung penambahan fitur tersebut. Oleh karena itu, nama folder dan struktur program tidak sepenuhnya sama dengan versi UTS. Repository UAS juga dibuat secara terpisah sehingga riwayat commit UTS tidak tergabung secara langsung.
+
+**Referensi project:**
+
+- [Source Code UTS](https://github.com/Farilzzz/240605110087-Faril-Isra-Albiansyah-Praktikum-Mobile-Programming-A/tree/main/UTS/gym_app)
+- [Source Code UAS](https://github.com/Farilzzz/240605110087-Faril-Isra-Albiansyah-UAS-Mobile-Programming-Practikum)
+
+### Perbandingan Pengembangan
+
+| Fitur | UTS | UAS |
+|---|---|---|
+| Katalog latihan | Tersedia | Dipertahankan |
+| Integrasi ExerciseDB API | Tersedia | Dipertahankan |
+| Pencarian latihan | Tersedia | Dipertahankan |
+| Detail latihan dan GIF | Tersedia | Dipertahankan |
+| Registrasi dan login lokal | Belum | Ditambahkan |
+| Profil pengguna | Belum | Ditambahkan |
+| Favorit latihan | Belum | Ditambahkan |
+| Jadwal workout | Belum | Ditambahkan |
+| Notifikasi pengingat | Belum | Ditambahkan |
+| Sesi dan riwayat latihan | Belum | Ditambahkan |
+
+Dengan pengembangan tersebut, aplikasi yang sebelumnya berfokus pada pencarian referensi latihan diperluas menjadi aplikasi untuk membantu pengguna merencanakan dan mencatat aktivitas workout.
