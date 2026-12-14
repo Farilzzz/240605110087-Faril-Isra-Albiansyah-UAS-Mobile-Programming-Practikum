@@ -39,7 +39,7 @@ Repository ini berisi snapshot source UAS terbaru, bukan seluruh riwayat commit 
 
 - Flutter dan Dart (pubspec mensyaratkan Dart ^3.10.1).
 - GetX untuk navigasi dan pengelolaan state.
-- ExerciseDB OSS API: https://oss.exercisedb.dev/api/v1.
+- ExerciseDB OSS API: https://oss.exercisedb.dev/docs.
 - HTTP untuk komunikasi API.
 - SQLite melalui sqflite untuk akun, profil, jadwal dan catatan lokal.
 - SharedPreferences untuk sesi dan preferensi/penyimpanan ringan.
